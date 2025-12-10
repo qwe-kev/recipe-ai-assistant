@@ -14,28 +14,6 @@ Traditional recipe apps rely on keyword search and lack intelligent understandin
 - **Privacy-first architecture** with local LLMs
 - **Production-ready design** with REST API and scalability considerations
 
-## Architecture
-
-┌─────────────┐
-│ User UI │ (Terminal)
-└──────┬──────┘
-│
-▼
-┌─────────────────────────────────────┐
-│ Java Spring Boot API │
-│ ┌──────────┐ ┌──────────────┐ │
-│ │ RAG │ │ AI Agents │ │
-│ │ Service │ │ + Tools │ │
-│ └──────────┘ └──────────────┘ │
-└──────┬──────────────────┬──────────┘
-│ │
-▼ ▼
-┌─────────────┐ ┌──────────────┐
-│ ChromaDB │ │ Ollama │
-│ (Vector DB) │ │ (Local LLM) │
-└─────────────┘ └──────────────┘
-
-
 ## Tech Stack
 
 ### Backend
