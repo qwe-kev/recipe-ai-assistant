@@ -153,27 +153,5 @@ curl -X POST http://localhost:8080/api/recipes/agent
 "If I need 3 cups of milk and each recipe uses 1.5 cups, how many recipes can I make?"
 "Find chicken recipes and convert the ingredient amounts from cups to ml"
 
-## Project Structure
-recipe-ai-assistant/
-├── data/
-│ └── recipes.json # Downloaded recipe data
-├── chroma_data/ # Vector database storage
-├── fetch_recipes.py # API data fetcher
-├── build_database.py # Vector DB builder
-├── chroma_server.py # Flask API for ChromaDB
-├── recipe_assistant.py # Standalone Python chat
-├── terminal_chat.py # Terminal UI
-└── requirements.txt # Python dependencies
 
-recipe-assistant-java/
-├── src/main/java/com/recipeai/
-│ ├── RecipeAiApplication.java # Spring Boot entry point
-│ ├── controller/
-│ │ └── RecipeController.java # REST API endpoints
-│ ├── service/
-│ │ ├── RecipeRagService.java # RAG implementation
-│ │ └── RecipeAgentService.java # Agent orchestration
-│ └── tools/
-│ └── RecipeTools.java # Agent tool definitions
-└── pom.xml # Maven dependencies
 
